@@ -6,7 +6,7 @@ TODO's =
 
 -Améliorer interface fiche  
 
--Gestion validation fiche  
+~~ -Gestion validation fiche  ~~
 
 -Trigger temporel 'has badged' (passer à false pour 13h00 et 5h00)  
 
