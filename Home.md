@@ -1,6 +1,6 @@
 TODO's =  
 
--Gestion Promo, Groupes, Etudiants, Utilisateurs  
+**-Gestion Promo, Groupes, Etudiants, Utilisateurs**
 
 -Validation par mail du nouvel utilisateur  
 
