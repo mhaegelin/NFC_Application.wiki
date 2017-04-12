@@ -8,7 +8,7 @@ TODO's =
 
 _Gestion validation fiche_
 
-**Trigger temporel 'has badged' (passer à false pour 13h00 et 5h00)**
+_Trigger temporel 'has badged' (passer à false pour 13h00 et 5h00)_
 
 **Recuperer Traces NFC lors de l'ajout**
 
