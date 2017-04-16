@@ -4,7 +4,7 @@ TODO's =
 
 **Validation par mail du nouvel utilisateur**
 
-**Améliorer interface fiche**
+_Améliorer interface fiche_
 
 _Gestion validation fiche_
 
