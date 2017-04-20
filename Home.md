@@ -12,7 +12,8 @@ _Trigger temporel 'has badged' (passer à false pour 13h00 et 5h00)_
 
 **Recuperer Traces NFC lors de l'ajout**
 
-**Visualiser/Imprimer/Exporter fiches pour la scolarité**
+**Visualiser/Imprimer/Exporter fiches pour la scolarité** 
+-> INSTALLER `reportlab` : pip install reportlab
 
 **Deployer le tout sur la VM**
 
