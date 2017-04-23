@@ -2,6 +2,14 @@ TODO's =
 
 **Gestion Promo, Groupes**  
 
+**Contrôles de saisie**  
+
+**Changement password obligatoire pour le nouvel utilisateur**  
+
+**Rendre possible l'apparition des absents sur les fiches presomptives à valider**  
+
+**Rendre possible la gestion de plusieurs fiches**  
+
 _Gestion Etudiants, Utilisateurs_  
 
 _Validation par mail du nouvel utilisateur_
